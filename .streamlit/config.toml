@@ -1,0 +1,11 @@
+[server]
+# Only this computer can open the app, so uploaded feedback stays private
+address = "localhost"
+maxUploadSize = 50
+
+[browser]
+# Keep the app fully offline: do not send usage statistics to Streamlit
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1565c0"

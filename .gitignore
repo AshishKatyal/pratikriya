@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Never commit real student feedback. Keep only public or synthetic samples in data/samples/.
+data/*
+!data/samples/
+evaluation/results.csv
+build/
+dist/
+*.egg-info/
+pratikriya_evaluation.csv
